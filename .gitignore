@@ -1,0 +1,1 @@
+venv/\nnode_modules/\n.env\nbackend/media/\n__pycache__/\n*.pyc\n.DS_Store\n

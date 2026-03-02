@@ -1,0 +1,1 @@
+# Frontend (Vite + React)\n\nInstall dependencies and run dev server:\n\n```bash\ncd frontend\nnpm install\nnpm run dev\n```\n\nSet `VITE_API_URL` in `.env` if your backend is running elsewhere.\n
